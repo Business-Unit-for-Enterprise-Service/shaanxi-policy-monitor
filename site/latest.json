@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "report_type": "shaanxi-policy-daily",
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T16:52:46+08:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:13:26+08:00",
   "timezone": "Asia/Shanghai",
   "count_basis": "discovery_and_changes_on_report_date",
   "counts": {
@@ -2895,5 +2895,5 @@
       "changes": []
     }
   ],
-  "report_url": "https://business-unit-for-enterprise-service.github.io/shaanxi-policy-monitor/daily/2026-12-07.html"
+  "report_url": "https://business-unit-for-enterprise-service.github.io/shaanxi-policy-monitor/daily/2026-12-08.html"
 }
