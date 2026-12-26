@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "report_type": "shaanxi-policy-daily",
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T14:54:27+08:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:34:18+08:00",
   "timezone": "Asia/Shanghai",
   "count_basis": "discovery_and_changes_on_report_date",
   "counts": {
@@ -28,7 +28,7 @@
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-11-27T17:00:10+08:00",
-      "message": "Network/TLS failure: ConnectTimeout"
+      "message": "Network/TLS failure: ConnectionError"
     },
     {
       "id": "xian-kjj-notices",
@@ -40,7 +40,7 @@
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-11-27T17:00:10+08:00",
-      "message": "Network/TLS failure: ConnectTimeout"
+      "message": "Network/TLS failure: ConnectionError"
     },
     {
       "id": "xian-kjj-policies",
@@ -52,7 +52,7 @@
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-11-27T17:00:10+08:00",
-      "message": "Network/TLS failure: ConnectTimeout"
+      "message": "Network/TLS failure: ConnectionError"
     },
     {
       "id": "shaanxi-gxt",
@@ -2895,5 +2895,5 @@
       "changes": []
     }
   ],
-  "report_url": "https://business-unit-for-enterprise-service.github.io/shaanxi-policy-monitor/daily/2026-12-25.html"
+  "report_url": "https://business-unit-for-enterprise-service.github.io/shaanxi-policy-monitor/daily/2026-12-26.html"
 }
