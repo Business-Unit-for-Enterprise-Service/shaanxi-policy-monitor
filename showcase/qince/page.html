@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6fbff">
+<title>秦策 · 西安企业政策顾问</title>
+<style>%%%style%%%</style>
+</head>
+<body id="top">
+<header><div class="wrap topbar">
+<a href="#top" class="brand" aria-label="秦策首页" data-home>
+<svg width="44" height="42" viewBox="0 0 46 44" fill="none" aria-hidden="true">
+<path d="M2 8l19 9v22L2 30Z" fill="#235aea"/>
+<path d="m44 8-19 9v22l19-9Z" fill="#143bbc"/>
+<path d="M5 5 23 0l18 5-18 8Z" fill="#55a9ff"/>
+<path d="m2 16 19 9v5L2 21zM44 16l-19 9v5l19-9Z" fill="white"/>
+</svg>秦策</a>
+<span class="loc"><i data-icon="pin"></i>西安</span>
+<nav><a href="#top" data-home class="active">首页</a><a href="#policies">政策库</a><button data-calc>补贴测算</button><button data-about>关于秦策</button></nav>
+<div class="tools"><button class="saved" data-saved aria-label="我的收藏"><i data-icon="save"></i><span>我的收藏</span><b id="badge" hidden></b></button>
+<button class="primary" data-match><i data-icon="spark"></i>智能匹配</button></div>
+</div></header>
+<main>
+<section class="hero">
+<div class="panorama">%%%scene%%%</div>
+<div class="wrap"><div class="intro">
+<p class="eyebrow">西安企业政策顾问 <span>体验版 · 待人工复核</span></p>
+<h1>找准政策，<em>算清补贴</em></h1>
+<p class="subtitle">从申报条件到材料清单，帮你找到适合企业的政策。</p>
+<form id="find" role="search"><i data-icon="search"></i><input type="search" autocomplete="off" id="q" placeholder="搜索政策、行业或关键词" aria-label="搜索政策、行业或关键词"><button class="primary">搜索政策</button></form>
+<div class="quick">热门搜索<button>数字化改造</button><button>高新技术企业</button><button>研发费用</button><button>先投后股</button></div>
+</div></div>
+</section>
+<section class="wrap library" id="policies" aria-label="政策库">
+<div class="libtop"><h2 id="lib-title">精选政策</h2>
+<div class="display"><label><i data-icon="pin"></i><select id="area" aria-label="政策层级"><option value="">全部层级</option><option>西安市</option><option>陕西省</option><option>国家级</option></select><i data-icon="down"></i></label>
+<div class="views"><button class="chosen" aria-pressed="true" aria-label="卡片视图" id="grid"><i data-icon="grid"></i></button><button aria-label="列表视图" aria-pressed="false" id="list"><i data-icon="rows"></i></button></div></div></div>
+<div id="tabs" class="tabs"></div>
+<div id="feedback" aria-live="polite"></div>
+<div id="cards"></div>
+<div class="bottom-note"><i data-icon="shield"></i>2026 年 12 月 31 日 · AI 整理公开资料，待人工复核。算例为虚构数据，申报以主管部门当期通知为准。</div>
+</section>
+</main>
+<footer><div class="wrap"><strong>秦策</strong><span>西安企业政策顾问</span><button data-calc>补贴测算</button><button data-about>关于秦策</button><a href="#top">返回顶部 ↑</a></div></footer>
+<dialog id="panel" aria-labelledby="caption"><div class="modalhead"><span id="panelType"></span><button class="close" aria-label="关闭" id="close"><i data-icon="x"></i></button></div><div class="body" id="content"></div></dialog>
+<div role="status" id="toast"></div>
+<script>const data=%%%records%%%;
+%%%script%%%</script>
+</body>
+</html>
