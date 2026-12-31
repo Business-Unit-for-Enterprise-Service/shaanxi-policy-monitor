@@ -1,0 +1,82 @@
+name: 西安企业政策每日采集
+
+on:
+  schedule:
+    # 08:15 Asia/Shanghai
+    - cron: '15 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/xian-daily.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: xian-policy-daily
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: macos-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install .
+      - uses: actions/checkout@v6
+        with:
+          ref: xian-data
+          path: .snapshot
+      - name: 读取西安台账并采集
+        run: |
+          test -s .snapshot/state.json
+          python -u -m shaanxi_policy.xian --pages 2 --budget 30 \
+            --state .snapshot/state.json --output site/xian
+      - name: 采集摘要
+        if: ${{ !cancelled() && hashFiles('site/xian/latest.json') != '' }}
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+          report = json.loads(Path("site/xian/latest.json").read_text(encoding="utf-8"))
+          c = report["counts"]
+          print(f"### 西安企业政策 · {report['generated_at']}\n")
+          print(f"完成 {c['healthy']} / 部分完成 {c['partial']} / 失败 {c['failed']}，共 {c['sources']} 个栏目。\n")
+          print(f"本次核对 {c['checked_this_run']} 条，累计 {c['total']} 条。")
+          if c["failed"] == c["sources"]:
+              print("\n**采集失败，沿用历史台账，无法判断今日新增。**")
+          else:
+              print(f"今日新收录 {c['discovered']} 条，原文有变更 {c['updated']} 条。")
+          for s in report["sources"]:
+              if s["status"] in ("failed", "partial"):
+                  print(f"\n- {s['name']}：{s['message']}")
+          PY
+      - name: 保存增量状态和报告
+        working-directory: .snapshot
+        run: |
+          mkdir -p site/daily
+          cp ../site/xian/{index.html,latest.json,review.csv} site/
+          cp ../site/xian/daily/* site/daily/
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add state.json site
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: update Xi’an policy snapshot and review list'
+            git push origin HEAD:xian-data
+          fi
+      - name: 下载本次报告（含失败详情）
+        if: ${{ !cancelled() && hashFiles('site/xian/latest.json') != '' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: xian-policy-report
+          path: site/xian/
+          retention-days: 30
+          if-no-files-found: error

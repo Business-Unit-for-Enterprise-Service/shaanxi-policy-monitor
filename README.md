@@ -2,6 +2,10 @@
 
 ## 西安专项采集
 
+GitHub Actions [西安企业政策每日采集](https://github.com/Business-Unit-for-Enterprise-Service/shaanxi-policy-monitor/actions/workflows/xian-daily.yml) 计划每天北京时间 **08:15** 在 `main` 上运行（实际启动可能延迟）。每栏目最多 2 页、30 条详情。可在 Actions 中选择 `main` → **Run workflow** 手动补跑；修改该工作流并合入 `main` 时也会试跑一次。
+
+西安的增量状态和报告保存在独立分支 [xian-data](https://github.com/Business-Unit-for-Enterprise-Service/shaanxi-policy-monitor/tree/xian-data)，以 2026-12-31 本地采集的 125 条去重线索为起点。可直接查看[复核表](https://github.com/Business-Unit-for-Enterprise-Service/shaanxi-policy-monitor/blob/xian-data/site/review.csv)和[按日归档](https://github.com/Business-Unit-for-Enterprise-Service/shaanxi-policy-monitor/tree/xian-data/site/daily)。每次运行的 `xian-policy-report` 下载包保留 30 天，解压后打开 `index.html`。所有栏目均失败时，Actions 标为失败，本次报告用于排查，分支保留上次有效台账。部分失败时请结合运行摘要和各条的最近核对时间判断覆盖情况。
+
 在项目根目录，按下文“运行”安装依赖后，执行：
 
 ```sh

@@ -16,6 +16,7 @@ DATE_TOKEN = re.compile(r"(?:(20\d{2})\s*[年/.-]\s*)?(\d{1,2})\s*[月/.-]\s*(\d
 def clean(value, limit=240):
     value = re.sub(r"\s+", " ", str(value or "")).strip()
     value = re.sub(r"\b1[3-9]\d{9}\b|\b0\d{2,3}[-— ]?\d{7,8}\b", "[电话略]", value)
+    value = re.sub(r"[\w.+-]+@[\w.-]+\.[a-z]{2,}", "[邮箱略]", value, flags=re.ASCII | re.I)
     return value[:limit] + ("…" if len(value) > limit else "")
 
 
