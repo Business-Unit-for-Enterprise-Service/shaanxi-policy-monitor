@@ -19,16 +19,32 @@ def clean(value, limit=240):
     return value[:limit] + ("…" if len(value) > limit else "")
 
 
-def relevant(title):
-    return not EXCLUDE.search(title) and bool(TOPICS.search(title) and ACTIONS.search(title))
+XI_AN_TOPICS = re.compile(
+    r"知识产权|专利|商标|个转企|个体工商户|科创|孵化器|软件|外贸|外经贸|老字号|稳岗|就业创业|"
+    r"外资|商贸|零碳|低碳|技术改造|专精特新|服务贸易|应用场景|消费环境|便民生活圈|文旅|物流"
+)
+
+
+def relevant(title, source=None):
+    if EXCLUDE.search(title):
+        return False
+    if source and source.get("xian"):
+        if re.search(r"注销|处罚听证|许可公示|行政处罚|事故调查|评审专家抽取|公众聚集文化经营场所|"
+                     r"资格考试|被征地农民|职称评审|聘请会计师事务所|统计报表填写", title):
+            return False
+        return bool((TOPICS.search(title) or XI_AN_TOPICS.search(title))
+                    and (ACTIONS.search(title) or re.search(r"指南|清单|条例|申领|评定|实施方案|兑付|废止", title)))
+    return bool(TOPICS.search(title) and ACTIONS.search(title))
 
 
 def category(title):
-    if re.search(r"公示|公布|名单|验收", title):
-        return "结果公示与认定"
     if re.search(r"征求|听证", title):
         return "政策征求意见"
-    if re.search(r"申报|征集|申请|遴选", title):
+    if re.search(r"废止|管理办法|实施细则", title):
+        return "政策措施与解读"
+    if re.search(r"公示|公布|名单|通过验收|拟认定", title):
+        return "结果公示与认定"
+    if re.search(r"申报|征集|申请|遴选|项目入库|组织推荐|开展.*(?:评定|认定)工作", title):
         return "申报与征集"
     return "政策措施与解读"
 
@@ -37,9 +53,10 @@ def restrictions(soup):
     return " ".join(n.get("content", "") for n in soup.select('meta[name="robots"]')).lower()
 
 
-def discover(page, source):
+def listing_links(page, source):
     soup = BeautifulSoup(page.html, "html.parser")
-    if "nofollow" in restrictions(soup) or "none" in restrictions(soup):
+    rules = restrictions(soup) + " " + page.x_robots.lower()
+    if "nofollow" in rules or "none" in rules:
         raise FetchError("Listing prohibits automated link following")
     anchors = soup.select(source["link_selector"])
     matched = {}
@@ -54,7 +71,25 @@ def discover(page, source):
         raise FetchError("Reviewed listing contains no matching article links")
     if len(matched) > 150:
         raise FetchError("Listing exceeds reviewed link budget")
-    return [{"url": u, "title": t} for u, t in matched.items() if relevant(t)]
+    links = [{"url": u, "title": t} for u, t in matched.items() if relevant(t, source)]
+    next_url = None
+    if source.get("xian"):
+        # Follow only the immediately next numbered page linked by this column.
+        directory, filename = page.url.rsplit("/", 1)
+        if re.fullmatch(r"\d+\.html", filename) and directory == source["url"].rsplit("/", 1)[0]:
+            expected = f"{directory}/{int(filename[:-5]) + 1}.html"
+            for anchor in soup.select("a[href]"):
+                try:
+                    if source_link(anchor["href"], page.url, source) == expected:
+                        next_url = expected
+                        break
+                except ValueError:
+                    continue
+    return links, next_url
+
+
+def discover(page, source):
+    return listing_links(page, source)[0]
 
 
 def deadline_candidates(text, published):
@@ -117,7 +152,7 @@ def deadline_state(record, on_date):
 
 def extract(page, source):
     soup = BeautifulSoup(page.html, "html.parser")
-    robots = restrictions(soup)
+    robots = restrictions(soup) + " " + page.x_robots.lower()
     if "noindex" in robots or "none" in robots:
         raise FetchError("Article prohibits indexing")
     body = soup.select_one(source["body_selector"])
@@ -138,12 +173,11 @@ def extract(page, source):
         publication_basis = "原文URL日期，待核实" if published else "未识别"
     paragraphs = [p.get_text(" ", strip=True) for p in body.select("p")]
     text = "\n".join(paragraphs) if paragraphs else body.get_text(" ", strip=True)
-    if len(text.strip()) < 40:
-        raise FetchError("Article body is unexpectedly empty or image-only")
+    short = len(text.strip()) < 40
     suppressed = "nosnippet" in robots or bool(re.search(r"max-snippet\s*:\s*0", robots))
     sentences = [clean(s, 220) for s in re.split(r"[。\n]", text) if s.strip()]
     highlights = []
-    if not suppressed:
+    if not suppressed and not short:
         for pattern in [r"给予|补助|奖补|最高|不超过.*万元|税额", r"申报条件|申报对象|独立法人|申报单位|申报企业"]:
             selected = next((s for s in sentences if len(s) >= 25 and re.search(pattern, s)), None)
             if selected and selected not in highlights:
@@ -156,12 +190,15 @@ def extract(page, source):
             continue
         if re.search(r"\.(pdf|docx?|xlsx?|zip|rar)$", urlsplit(link).path, re.I):
             attachments.append({"title": clean(a.get_text(" ", strip=True) or "附件", 120), "url": link})
-    dates = [] if suppressed else deadline_candidates(text, published)
+    if short and not (source.get("xian") and attachments):
+        raise FetchError("Article body is unexpectedly empty or image-only")
+    dates = [] if suppressed or short else deadline_candidates(text, published)
     return {
         "id": digest(page.url)[:20], "url": page.url, "title": title,
         "source_id": source["id"], "source_name": source["name"], "region": source["region"],
         "published_date": published, "publication_basis": publication_basis,
         "category": category(title), "highlights": highlights, "dates": dates,
+        **({"content_status": "attachment_only" if short else "body_read"} if source.get("xian") else {}),
         "attachments": attachments[:12], "snippet_suppressed": suppressed,
         "content_hash": digest(title + "\n" + str(published) + "\n" + text + "\n" + str(attachments)),
     }

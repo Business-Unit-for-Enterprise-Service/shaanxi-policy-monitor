@@ -4,7 +4,7 @@ import copy
 from datetime import datetime, timedelta
 
 from industry_monitor_core.web import FetchError
-from .extract import discover, extract, relevant
+from .extract import listing_links, extract, relevant
 from .http import PolicyClient
 
 USER_AGENT = "ShaanxiPolicyMonitor/0.1 (+https://github.com/Business-Unit-for-Enterprise-Service/shaanxi-policy-monitor)"
@@ -32,18 +32,25 @@ def collect(sources, previous, instant, budget=12, client=None):
         queue = state["queue"].setdefault(sid, {})
         baseline = not info.get("initialized_at")
         try:
-            listing = client.fetch(source["url"], source)
-            links = discover(listing, source)
-            for link in links:
-                # Revisit visible policies, and older retained policies in a rotating queue.
-                queue.setdefault(link["url"], {**link, "baseline": baseline, "queued_at": stamp})
+            url = source["url"]
+            pages = 0
+            while url and pages < source.get("pages", 1):
+                links, url = listing_links(client.fetch(url, source), source)
+                pages += 1
+                if source.get("xian"):
+                    report["pages"] = pages
+                for link in links:
+                    # Older pages are backfill, never announce them as new releases.
+                    queue.setdefault(link["url"], {**link, "baseline": baseline or pages > 1, "queued_at": stamp})
             for url in source.get("seeds", []):
                 queue.setdefault(url, {"url": url, "title": "参考政策", "baseline": baseline, "queued_at": stamp})
             info.setdefault("initialized_at", stamp)
             report["status"] = "ok"
             report["message"] = "已检查栏目首页；文章按预算轮换复查"
+            if source.get("xian"):
+                report["message"] = f"已检查 {pages} 页；文章按预算轮换复查"
         except FetchError as error:
-            report.update(status="failed", message=str(error))
+            report.update(status="partial" if pages else "failed", message=f"第 {pages + 1} 页：{error}")
             # Keep old records, but never misreport failure as no new policies.
             report["pending"] = len(queue)
             health.append(report)
@@ -58,7 +65,7 @@ def collect(sources, previous, instant, budget=12, client=None):
             try:
                 page = client.fetch(url, source)
                 record = extract(page, source)
-                if not relevant(record["title"]):
+                if not relevant(record["title"], source):
                     queue.pop(url, None)
                     report["checked"] += 1
                     continue
