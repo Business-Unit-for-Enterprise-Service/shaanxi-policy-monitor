@@ -14,16 +14,18 @@ permissions:
 
 concurrency:
   group: xian-policy-daily
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   collect:
     if: github.ref == 'refs/heads/main'
-    runs-on: macos-latest
+    runs-on: ubuntu-24.04-arm
     timeout-minutes: 30
     permissions:
       contents: write
-    steps:
+    outputs:
+      retry: ${{ steps.crawl.outputs.retry }}
+    steps: &collect_steps
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
@@ -36,18 +38,42 @@ jobs:
           ref: xian-data
           path: .snapshot
       - name: 读取西安台账并采集
+        id: crawl
+        env:
+          RETRY: ${{ needs.collect.outputs.retry }}
         run: |
           test -s .snapshot/state.json
+          args=()
+          if [[ "$RETRY" == partial ]]; then args=(--retry-from .snapshot/site/latest.json); fi
+          rc=0
           python -u -m shaanxi_policy.xian --pages 2 --budget 30 \
-            --state .snapshot/state.json --output site/xian
+            --state .snapshot/state.json --output site/xian "${args[@]}" || rc=$?
+          if [[ "$RUNNER_OS" != Linux || ( "$rc" != 0 && "$rc" != 2 ) ]]; then exit "$rc"; fi
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          from pathlib import Path
+          from shaanxi_policy.xian import connection_failures
+          sources = json.loads(Path("site/xian/latest.json").read_text(encoding="utf-8"))["sources"]
+          active = [s for s in sources if s["status"] != "disabled"]
+          retry = connection_failures(active)
+          if active and len(retry) == len(active):
+              print("retry=all")
+          elif all(s["status"] == "failed" for s in active):
+              raise SystemExit(2)
+          elif retry:
+              print("retry=partial")
+          PY
       - name: 采集摘要
         if: ${{ !cancelled() && hashFiles('site/xian/latest.json') != '' }}
         run: |
           python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
+          import sys
           from pathlib import Path
           report = json.loads(Path("site/xian/latest.json").read_text(encoding="utf-8"))
           c = report["counts"]
+          if c["failed"] or c["partial"]:
+              print(f"::warning::西安 {c['failed']} 个栏目失败、{c['partial']} 个部分完成", file=sys.stderr)
           print(f"### 西安企业政策 · {report['generated_at']}\n")
           print(f"完成 {c['healthy']} / 部分完成 {c['partial']} / 失败 {c['failed']}，共 {c['sources']} 个栏目。\n")
           print(f"本次核对 {c['checked_this_run']} 条，累计 {c['total']} 条。")
@@ -60,6 +86,7 @@ jobs:
                   print(f"\n- {s['name']}：{s['message']}")
           PY
       - name: 保存增量状态和报告
+        if: steps.crawl.outputs.retry != 'all'
         working-directory: .snapshot
         run: |
           mkdir -p site/daily
@@ -72,11 +99,20 @@ jobs:
             git commit -m 'chore: update Xi’an policy snapshot and review list'
             git push origin HEAD:xian-data
           fi
-      - name: 下载本次报告（含失败详情）
+      - name: 上传本次报告（含失败详情）
         if: ${{ !cancelled() && hashFiles('site/xian/latest.json') != '' }}
         uses: actions/upload-artifact@v7
         with:
-          name: xian-policy-report
+          name: xian-policy-report-${{ runner.os }}
           path: site/xian/
           retention-days: 30
           if-no-files-found: error
+
+  retry:
+    needs: collect
+    if: needs.collect.outputs.retry != ''
+    runs-on: macos-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps: *collect_steps

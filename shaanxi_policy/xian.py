@@ -34,8 +34,22 @@ def sources(pages):
     return items
 
 
-def collect_city(registry, previous, instant, budget, client_factory=PolicyClient):
+def connection_failures(health):
+    errors = ("Network/TLS failure: ConnectTimeout", "Network/TLS failure: ConnectionError")
+    return {s["id"] for s in health if s["status"] == "failed" and s["message"].endswith(errors)}
+
+
+def collect_city(registry, previous, instant, budget, client_factory=PolicyClient, *, resume=None):
     """Keep each origin on one bounded client, including all its columns."""
+    keep = {}
+    if resume is not None:
+        if (resume["report_type"] != "xian-policy-daily"
+                or resume["generated_at"] != previous["updated_at"]
+                or resume["generated_at"] != instant.isoformat(timespec="seconds")
+                or {s["id"] for s in resume["sources"]} != {s["id"] for s in registry}):
+            raise ValueError("补采报告与西安台账或栏目不匹配")
+        retry = connection_failures(resume["sources"])
+        keep = {s["id"]: s for s in resume["sources"] if s["id"] not in retry}
     groups = {}
     for source in registry:
         groups.setdefault(source["allowed_hosts"][0], []).append(source)
@@ -50,6 +64,9 @@ def collect_city(registry, previous, instant, budget, client_factory=PolicyClien
         part["events"] = [e for e in previous["events"] if e["url"] in part["records"]]
         reports = []
         for column in columns:
+            if column["id"] in keep:
+                reports.append(keep[column["id"]])
+                continue
             part, rows = collect([column], part, instant, budget=budget, client=client)
             row = rows[0]
             reports.append(row)
@@ -74,6 +91,7 @@ def main():
     parser.add_argument("--budget", type=int, default=20, choices=range(1, 31))
     parser.add_argument("--state", type=Path, default=Path("data/xian/state.json"))
     parser.add_argument("--output", type=Path, default=Path("site/xian"))
+    parser.add_argument("--retry-from", type=Path, help="沿用本轮首次采集结果，只补采连接失败的栏目")
     args = parser.parse_args()
     registry = sources(args.pages)
     previous = empty_state()
@@ -82,7 +100,12 @@ def main():
         if previous.get("schema_version") != 1 or previous.get("scope") != "xian":
             parser.error("请指定西安专用状态文件，不能使用全省状态文件。")
     instant = datetime.now(LOCAL_TZ)
-    state, health = collect_city(registry, previous, instant, args.budget)
+    resume = None
+    if args.retry_from:
+        resume = json.loads(args.retry_from.read_text(encoding="utf-8"))
+        # Both attempts are one report. Keep its original start and event date.
+        instant = datetime.fromisoformat(resume["generated_at"])
+    state, health = collect_city(registry, previous, instant, args.budget, resume=resume)
     args.state.parent.mkdir(parents=True, exist_ok=True)
     tmp = args.state.with_suffix(".tmp")
     tmp.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

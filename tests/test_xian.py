@@ -124,3 +124,37 @@ def test_host_partition_keeps_independent_queues_and_same_day_events():
     state, _ = collect_city(registry, partial, NOW + timedelta(hours=1), 2, factory)
     assert len(state["records"]) == len(state["events"]) == 4
     assert not any(state["queue"].values())
+
+
+def test_retry_only_unreachable_columns_and_preserve_original_success():
+    registry = [MARKET, *(s for s in sources(2) if s["id"] in ("xian-finance", "xian-commerce"))]
+    calls = []
+
+    class Site(City):
+        def __init__(self, **kwargs):
+            super().__init__()
+
+        def fetch(self, url, source):
+            sid = source["id"]
+            calls.append(sid)
+            if sid == "xian-finance":
+                raise FetchError("HTTP 403")
+            if sid == "xian-commerce" and calls.count(sid) == 1:
+                raise FetchError("Network/TLS failure: ConnectTimeout")
+            page = super().fetch(url.replace("xasswj.", "scjg."), source)
+            page.url = url
+            return page
+
+    first, health = collect_city(registry, empty_state(), NOW, 30, Site)
+    report = xian_payload(first, health, NOW)
+    assert report["counts"]["failed"] == 2
+    n = len(calls)
+    state, health = collect_city(registry, first, NOW, 30, Site, resume=report)
+    assert set(calls[n:]) == {"xian-commerce"}
+    assert state["records"].items() >= first["records"].items()
+    counts = xian_payload(state, health, NOW)["counts"]
+    assert counts["healthy"] == 2 and counts["failed"] == 1
+    assert len(state["records"]) == 4
+    assert counts["checked_this_run"] == counts["total"] == counts["mirrors"] == 2
+    with pytest.raises(ValueError):
+        collect_city(registry, first, NOW + timedelta(days=1), 30, Site, resume=report)
