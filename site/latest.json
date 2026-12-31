@@ -2,7 +2,7 @@
   "schema_version": 1,
   "report_type": "xian-policy-daily",
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T18:43:47+08:00",
+  "generated_at": "2026-12-31T19:10:30+08:00",
   "timezone": "Asia/Shanghai",
   "count_basis": "discovery_and_changes_on_report_date",
   "counts": {
@@ -12,144 +12,134 @@
     "total": 125,
     "urgent": 0,
     "sources": 13,
-    "healthy": 13,
+    "healthy": 3,
     "partial": 0,
-    "failed": 0,
+    "failed": 10,
     "mirrors": 3,
-    "checked_this_run": 125,
+    "checked_this_run": 26,
     "pending": 0
   },
-  "coverage": "本次读到 125 条，累计合并 3 条转载，另有 0 个链接排队。仅覆盖列明栏目，历史建档和本次收录均不代表今日发布。以下为机器筛选线索，均待人工复核。",
+  "coverage": "本次读到 26 条，累计合并 3 条转载，另有 0 个链接排队。仅覆盖列明栏目，历史建档和本次收录均不代表今日发布。以下为机器筛选线索，均待人工复核。",
   "sources": [
     {
       "id": "xian-gxj",
       "name": "西安市工业和信息化局 · 通知公告",
       "url": "https://gxj.xa.gov.cn/gzdt/tzgg/1.html",
       "region": "西安市",
-      "status": "ok",
-      "checked": 17,
+      "status": "failed",
+      "checked": 0,
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-12-31T18:43:47+08:00",
-      "pages": 2,
-      "message": "已检查 2 页；文章按预算轮换复查"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "xian-kjj-notices",
       "name": "西安市科学技术局 · 通知公告",
       "url": "https://xakj.xa.gov.cn/kjdt/tzgg/1.html",
       "region": "西安市",
-      "status": "ok",
-      "checked": 18,
+      "status": "failed",
+      "checked": 0,
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-12-31T18:43:47+08:00",
-      "pages": 2,
-      "message": "已检查 2 页；文章按预算轮换复查"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "xian-kjj-policies",
       "name": "西安市科学技术局 · 部门文件",
       "url": "https://xakj.xa.gov.cn/zwgk/zcwj/bmwj/1.html",
       "region": "西安市",
-      "status": "ok",
-      "checked": 16,
+      "status": "failed",
+      "checked": 0,
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-12-31T18:43:47+08:00",
-      "pages": 1,
-      "message": "已检查 1 页；文章按预算轮换复查"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "xian-fgw",
       "name": "西安市发展和改革委员会 · 通知公告",
       "url": "https://xadrc.xa.gov.cn/xwzx/tzgg/1.html",
       "region": "西安市",
-      "status": "ok",
-      "checked": 4,
+      "status": "failed",
+      "checked": 0,
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-12-31T18:43:47+08:00",
-      "pages": 2,
-      "message": "已检查 2 页；文章按预算轮换复查"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "xian-finance",
       "name": "西安市财政局 · 通知公告",
       "url": "https://xaczj.xa.gov.cn/xwzx/tzgg/1.html",
       "region": "西安市",
-      "status": "ok",
+      "status": "failed",
       "checked": 0,
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-12-31T18:43:47+08:00",
-      "pages": 2,
-      "message": "已检查 2 页；文章按预算轮换复查"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "xian-commerce",
       "name": "西安市商务局 · 通知公告",
       "url": "https://xasswj.xa.gov.cn/xwzx/tzgg/1.html",
       "region": "西安市",
-      "status": "ok",
-      "checked": 5,
+      "status": "failed",
+      "checked": 0,
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-12-31T18:43:47+08:00",
-      "pages": 2,
-      "message": "已检查 2 页；文章按预算轮换复查"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "xian-market",
       "name": "西安市市场监督管理局 · 通知公告",
       "url": "https://scjg.xa.gov.cn/xwzx/tzgg/1.html",
       "region": "西安市",
-      "status": "ok",
-      "checked": 18,
+      "status": "failed",
+      "checked": 0,
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-12-31T18:43:47+08:00",
-      "pages": 2,
-      "message": "已检查 2 页；文章按预算轮换复查"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "xian-etdz",
       "name": "西安经开区 · 通知公告",
       "url": "https://xetdz.xa.gov.cn/xwzx/tzgg/1.html",
       "region": "西安市",
-      "status": "ok",
-      "checked": 7,
+      "status": "failed",
+      "checked": 0,
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-12-31T18:43:47+08:00",
-      "pages": 2,
-      "message": "已检查 2 页；文章按预算轮换复查"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "xian-hightech",
       "name": "西安高新区 · 通知公告",
       "url": "https://xdz.xa.gov.cn/xwzx/tzgg/1.html",
       "region": "西安市",
-      "status": "ok",
-      "checked": 16,
+      "status": "failed",
+      "checked": 0,
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-12-31T18:43:47+08:00",
-      "pages": 2,
-      "message": "已检查 2 页；文章按预算轮换复查"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "xian-hightech-policy",
       "name": "西安高新区 · 优惠政策",
       "url": "https://xdz.xa.gov.cn/zwgk/zcfg/yhzc/1.html",
       "region": "西安市",
-      "status": "ok",
-      "checked": 1,
+      "status": "failed",
+      "checked": 0,
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-12-31T18:43:47+08:00",
-      "pages": 1,
-      "message": "已检查 1 页；文章按预算轮换复查"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "xian-gov-funds",
@@ -160,7 +150,7 @@
       "checked": 11,
       "failed": 0,
       "pending": 0,
-      "last_success_at": "2026-12-31T18:43:47+08:00",
+      "last_success_at": "2026-12-31T19:10:30+08:00",
       "pages": 2,
       "message": "已检查 2 页；文章按预算轮换复查"
     },
@@ -173,7 +163,7 @@
       "checked": 1,
       "failed": 0,
       "pending": 0,
-      "last_success_at": "2026-12-31T18:43:47+08:00",
+      "last_success_at": "2026-12-31T19:10:30+08:00",
       "pages": 2,
       "message": "已检查 2 页；文章按预算轮换复查"
     },
@@ -186,7 +176,7 @@
       "checked": 14,
       "failed": 0,
       "pending": 0,
-      "last_success_at": "2026-12-31T18:43:47+08:00",
+      "last_success_at": "2026-12-31T19:10:30+08:00",
       "pages": 2,
       "message": "已检查 2 页；文章按预算轮换复查"
     },
@@ -239,7 +229,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -279,7 +269,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -315,7 +305,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -346,7 +336,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -382,7 +372,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -424,7 +414,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -457,7 +447,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -508,7 +498,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -544,7 +534,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -580,7 +570,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -613,7 +603,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -649,7 +639,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -685,7 +675,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -737,7 +727,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -798,7 +788,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -849,7 +839,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -893,7 +883,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -929,7 +919,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -981,7 +971,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -1028,7 +1018,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -1074,7 +1064,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -1140,7 +1130,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -1171,7 +1161,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -1229,7 +1219,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -1273,7 +1263,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -1306,7 +1296,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -1337,7 +1327,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -1371,7 +1361,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -1404,7 +1394,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -1493,7 +1483,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -1527,7 +1517,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -1563,7 +1553,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -1614,7 +1604,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -1669,7 +1659,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -1734,7 +1724,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -1778,7 +1768,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -1809,7 +1799,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -1855,7 +1845,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -1891,7 +1881,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -1935,7 +1925,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -1984,7 +1974,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2020,7 +2010,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2060,7 +2050,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2098,7 +2088,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2136,7 +2126,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2174,7 +2164,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2212,7 +2202,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2248,7 +2238,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2286,7 +2276,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2324,7 +2314,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2362,7 +2352,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2400,7 +2390,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2444,7 +2434,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -2490,7 +2480,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -2541,7 +2531,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2599,7 +2589,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2666,7 +2656,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2697,7 +2687,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -2733,7 +2723,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2784,7 +2774,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2826,7 +2816,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -2897,15 +2887,15 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
-      "id": "6bcaed7f0f35dc91b88d",
-      "url": "https://gxj.xa.gov.cn/gzdt/tzgg/2122615631776862209.html",
+      "id": "f82e6914283f1a1519e8",
+      "url": "https://www.xa.gov.cn/gk/czzj/zxzjgl/2122615631776862209.html",
       "title": "西安市工业和信息化局 关于开展2026年中小企业数字化转型城市试点 专项资金中小企业数字化改造项目（第六批）申报工作的通知",
-      "source_id": "xian-gxj",
-      "source_name": "西安市工业和信息化局 · 通知公告",
+      "source_id": "xian-gov-funds",
+      "source_name": "西安市人民政府 · 专项资金管理",
       "region": "西安市",
       "published_date": "2026-11-17",
       "publication_basis": "页面元数据",
@@ -2956,20 +2946,20 @@
       "attachments": [
         {
           "title": "1.数字化改造项目申报系统操作指引.docx",
-          "url": "https://gxj.xa.gov.cn/web_files/gxj/file/2026/11/17/202611171657467431746.docx"
+          "url": "https://www.xa.gov.cn/web_files/xian/file/2026/11/17/202611171657467431746.docx"
         },
         {
           "title": "2.区县、开发区项目申报推荐资料清单.docx",
-          "url": "https://gxj.xa.gov.cn/web_files/gxj/file/2026/11/17/202611171658024526474.docx"
+          "url": "https://www.xa.gov.cn/web_files/xian/file/2026/11/17/202611171658024526474.docx"
         },
         {
           "title": "3.区县、开发区工信主管部门联系方式（数转项目）.docx",
-          "url": "https://gxj.xa.gov.cn/web_files/gxj/file/2026/11/17/202611171658157600340.docx"
+          "url": "https://www.xa.gov.cn/web_files/xian/file/2026/11/17/202611171658157600340.docx"
         }
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": "2026-11-27",
@@ -2982,8 +2972,8 @@
       ],
       "mirrors": [
         {
-          "url": "https://www.xa.gov.cn/gk/czzj/zxzjgl/2122615631776862209.html",
-          "source_name": "西安市人民政府 · 专项资金管理"
+          "url": "https://gxj.xa.gov.cn/gzdt/tzgg/2122615631776862209.html",
+          "source_name": "西安市工业和信息化局 · 通知公告"
         }
       ],
       "review_status": "待人工复核",
@@ -3036,7 +3026,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -3072,7 +3062,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -3103,7 +3093,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -3149,7 +3139,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -3183,7 +3173,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -3234,7 +3224,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -3272,15 +3262,15 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
-      "id": "c95e0e02669b054c387e",
-      "url": "https://gxj.xa.gov.cn/gzdt/tzgg/2113181218544603138.html",
+      "id": "e90dd0144c1012af7d56",
+      "url": "https://www.xa.gov.cn/gk/czzj/zxzjgl/2113181218544603138.html",
       "title": "西安市工业和信息化局 关于开展2026年中小企业数字化转型城市试点 专项资金中小企业数字化改造项目（第五批） 申报工作的通知",
-      "source_id": "xian-gxj",
-      "source_name": "西安市工业和信息化局 · 通知公告",
+      "source_id": "xian-gov-funds",
+      "source_name": "西安市人民政府 · 专项资金管理",
       "region": "西安市",
       "published_date": "2026-10-22",
       "publication_basis": "页面元数据",
@@ -3337,20 +3327,20 @@
       "attachments": [
         {
           "title": "1.“数转系统”操作指引.docx",
-          "url": "https://gxj.xa.gov.cn/web_files/gxj/file/2026/10/22/202610221607571265504.docx"
+          "url": "https://www.xa.gov.cn/web_files/xian/file/2026/10/22/202610221607571265504.docx"
         },
         {
           "title": "2.区县、开发区项目申报推荐资料清单.docx",
-          "url": "https://gxj.xa.gov.cn/web_files/gxj/file/2026/10/22/202610221608070690430.docx"
+          "url": "https://www.xa.gov.cn/web_files/xian/file/2026/10/22/202610221608070690430.docx"
         },
         {
           "title": "3.区县、开发区工信主管联系方式（数转项目）.docx",
-          "url": "https://gxj.xa.gov.cn/web_files/gxj/file/2026/10/22/202610221608183346242.docx"
+          "url": "https://www.xa.gov.cn/web_files/xian/file/2026/10/22/202610221608183346242.docx"
         }
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -3362,8 +3352,8 @@
       ],
       "mirrors": [
         {
-          "url": "https://www.xa.gov.cn/gk/czzj/zxzjgl/2113181218544603138.html",
-          "source_name": "西安市人民政府 · 专项资金管理"
+          "url": "https://gxj.xa.gov.cn/gzdt/tzgg/2113181218544603138.html",
+          "source_name": "西安市工业和信息化局 · 通知公告"
         }
       ],
       "review_status": "待人工复核",
@@ -3407,7 +3397,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -3460,7 +3450,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -3496,7 +3486,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -3515,7 +3505,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -3531,11 +3521,11 @@
       "attachment_status": "none_detected"
     },
     {
-      "id": "45c9dc62b84467b87ea6",
-      "url": "https://gxj.xa.gov.cn/gzdt/tzgg/2098358849019383809.html",
+      "id": "efc75ae30cf5db0938f9",
+      "url": "https://www.xa.gov.cn/gk/czzj/zxzjgl/2098358849019383809.html",
       "title": "西安市工业和信息化局 关于开展2026年中小企业数字化转型城市试点 专项资金中小企业数字化改造项目（第四批） 申报工作的通知",
-      "source_id": "xian-gxj",
-      "source_name": "西安市工业和信息化局 · 通知公告",
+      "source_id": "xian-gov-funds",
+      "source_name": "西安市人民政府 · 专项资金管理",
       "region": "西安市",
       "published_date": "2026-09-11",
       "publication_basis": "页面元数据",
@@ -3580,20 +3570,20 @@
       "attachments": [
         {
           "title": "1.“数转系统”操作指引.docx",
-          "url": "https://gxj.xa.gov.cn/web_files/gxj/file/2026/09/11/202609111830089028293.docx"
+          "url": "https://www.xa.gov.cn/web_files/xian/file/2026/09/11/202609111830089028293.docx"
         },
         {
           "title": "2.区县、开发区项目申报推荐资料清单.docx",
-          "url": "https://gxj.xa.gov.cn/web_files/gxj/file/2026/09/22/202609221415102556612.docx"
+          "url": "https://www.xa.gov.cn/web_files/xian/file/2026/09/22/202609221415102556612.docx"
         },
         {
           "title": "3.区县、开发区工信主管联系方式（数转项目）.docx",
-          "url": "https://gxj.xa.gov.cn/web_files/gxj/file/2026/09/24/202609241046206616217.docx"
+          "url": "https://www.xa.gov.cn/web_files/xian/file/2026/09/24/202609241046206616217.docx"
         }
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": "2026-09-25",
@@ -3606,8 +3596,8 @@
       ],
       "mirrors": [
         {
-          "url": "https://www.xa.gov.cn/gk/czzj/zxzjgl/2098358849019383809.html",
-          "source_name": "西安市人民政府 · 专项资金管理"
+          "url": "https://gxj.xa.gov.cn/gzdt/tzgg/2098358849019383809.html",
+          "source_name": "西安市工业和信息化局 · 通知公告"
         }
       ],
       "review_status": "待人工复核",
@@ -3651,7 +3641,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -3687,7 +3677,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -3753,7 +3743,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": "2026-08-24",
@@ -3822,7 +3812,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -3866,7 +3856,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -3910,7 +3900,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -3968,7 +3958,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -4004,7 +3994,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -4066,7 +4056,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -4112,7 +4102,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -4184,7 +4174,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": "2026-07-03",
@@ -4216,7 +4206,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4291,7 +4281,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -4317,7 +4307,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4382,7 +4372,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -4401,7 +4391,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4434,7 +4424,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4465,7 +4455,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4496,7 +4486,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4527,7 +4517,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4558,7 +4548,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4591,7 +4581,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4622,7 +4612,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4653,7 +4643,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4718,7 +4708,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -4737,7 +4727,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4770,7 +4760,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4816,7 +4806,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -4837,7 +4827,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4883,7 +4873,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -4916,7 +4906,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -4937,7 +4927,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4982,7 +4972,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -5015,7 +5005,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -5037,7 +5027,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -5083,7 +5073,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -5119,7 +5109,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "linked_not_read"
     },
     {
@@ -5152,7 +5142,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -5186,7 +5176,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -5220,7 +5210,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -5254,7 +5244,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -5288,7 +5278,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -5321,7 +5311,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -5367,7 +5357,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -5412,7 +5402,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -5465,7 +5455,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -5504,7 +5494,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -5550,7 +5540,7 @@
       ],
       "mirrors": [],
       "review_status": "待人工复核",
-      "checked_this_run": true,
+      "checked_this_run": false,
       "attachment_status": "none_detected"
     },
     {
@@ -5569,7 +5559,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T18:43:47+08:00",
+      "last_checked_at": "2026-12-31T19:10:30+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
