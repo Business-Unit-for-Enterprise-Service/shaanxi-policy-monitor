@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "report_type": "xian-policy-daily",
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T19:43:18+08:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T14:49:32+08:00",
   "timezone": "Asia/Shanghai",
   "count_basis": "discovery_and_changes_on_report_date",
   "counts": {
     "discovered": 0,
     "updated": 0,
-    "baseline": 125,
+    "baseline": 0,
     "total": 125,
     "urgent": 0,
     "sources": 13,
@@ -150,7 +150,7 @@
       "checked": 11,
       "failed": 0,
       "pending": 0,
-      "last_success_at": "2026-12-31T19:43:18+08:00",
+      "last_success_at": "2027-01-01T14:49:32+08:00",
       "pages": 2,
       "message": "已检查 2 页；文章按预算轮换复查"
     },
@@ -163,7 +163,7 @@
       "checked": 1,
       "failed": 0,
       "pending": 0,
-      "last_success_at": "2026-12-31T19:43:18+08:00",
+      "last_success_at": "2027-01-01T14:49:32+08:00",
       "pages": 2,
       "message": "已检查 2 页；文章按预算轮换复查"
     },
@@ -176,7 +176,7 @@
       "checked": 14,
       "failed": 0,
       "pending": 0,
-      "last_success_at": "2026-12-31T19:43:18+08:00",
+      "last_success_at": "2027-01-01T14:49:32+08:00",
       "pages": 2,
       "message": "已检查 2 页；文章按预算轮换复查"
     },
@@ -224,9 +224,7 @@
         "evidence": "1.申报时间：请于2027年1月22日17:00前报送项目材料",
         "year_inferred": false
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -264,9 +262,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -300,9 +296,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -331,9 +325,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -367,9 +359,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -409,9 +399,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -442,9 +430,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -493,9 +479,7 @@
         "evidence": "各申报单位于2026年12月28日前，将纸质及电子版申报材料一并报送至西安市市场监督管理局经开区分局进行审核",
         "year_inferred": false
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -529,9 +513,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -565,9 +547,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -598,9 +578,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -634,9 +612,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -670,9 +646,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -722,9 +696,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -783,9 +755,7 @@
         "evidence": "申报单位须于 2026年 12 月 28 日 前，将纸质及电子申报材料一并报送至属地市场监管部门（联系方式见附件3）",
         "year_inferred": false
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -834,9 +804,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -878,9 +846,7 @@
         "evidence": "1.申报时间：请于2026年12月25日17:00前报送项目材料",
         "year_inferred": false
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -914,9 +880,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -966,9 +930,7 @@
         "evidence": "3、申报截止时间：2026年12月21日中午12：00前",
         "year_inferred": false
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1013,9 +975,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1059,9 +1019,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1125,9 +1083,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1156,9 +1112,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1214,9 +1168,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1258,9 +1210,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1291,9 +1241,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1322,9 +1270,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1356,9 +1302,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1389,9 +1333,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1478,9 +1420,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1512,9 +1452,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1548,9 +1486,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1599,9 +1535,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1654,9 +1588,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1719,9 +1651,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1763,9 +1693,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1794,9 +1722,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1840,9 +1766,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1876,9 +1800,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1920,9 +1842,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -1969,9 +1889,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2005,9 +1923,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2045,9 +1961,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2083,9 +1997,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2121,9 +2033,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2159,9 +2069,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2197,9 +2105,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2233,9 +2139,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2271,9 +2175,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2309,9 +2211,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2347,9 +2247,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2385,9 +2283,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2429,9 +2325,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2475,9 +2369,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2526,9 +2418,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2584,9 +2474,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2651,9 +2539,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2682,9 +2568,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2718,9 +2602,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2769,9 +2651,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2811,9 +2691,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2882,9 +2760,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -2959,7 +2835,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": "2026-11-27",
@@ -2967,9 +2843,7 @@
         "evidence": "申报单位须于11月27日前通过“数转系统”提交评测验收申请，根据系统提示填报提交相关资料",
         "year_inferred": true
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [
         {
           "url": "https://gxj.xa.gov.cn/gzdt/tzgg/2122615631776862209.html",
@@ -3021,9 +2895,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3057,9 +2929,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3088,9 +2958,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3134,9 +3002,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3168,9 +3034,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3219,9 +3083,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3257,9 +3119,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3340,16 +3200,14 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "截止时间待核实",
         "evidence": "存在多个日期"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [
         {
           "url": "https://gxj.xa.gov.cn/gzdt/tzgg/2113181218544603138.html",
@@ -3392,9 +3250,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3445,9 +3301,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3481,9 +3335,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3505,16 +3357,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -3583,7 +3433,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": "2026-09-25",
@@ -3591,9 +3441,7 @@
         "evidence": "申报单位须于9月25日前将申报资料提交至辖区工业和信息化主管部门 （ 链式转型和自主转型项目均需报送至辖区主管部门 ）",
         "year_inferred": true
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [
         {
           "url": "https://gxj.xa.gov.cn/gzdt/tzgg/2098358849019383809.html",
@@ -3636,9 +3484,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3672,9 +3518,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3743,7 +3587,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": "2026-08-24",
@@ -3751,9 +3595,7 @@
         "evidence": "申报单位须于8月24日前通过“数转系统”提交评测验收申请，企业需根据提示填报提交相关资料",
         "year_inferred": true
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -3807,9 +3649,7 @@
         "evidence": "各申报单位按要求填写《陕西省服务业标准化试点项目申报书》，准备相关证明材料，于2026年8月22日前报送至属地市场监督管理局标准化科（处）室（附件2）",
         "year_inferred": false
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3851,9 +3691,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3895,9 +3733,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3953,9 +3789,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -3989,9 +3823,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -4051,9 +3883,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -4097,9 +3927,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -4174,7 +4002,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": "2026-07-03",
@@ -4182,9 +4010,7 @@
         "evidence": "申报单位须于7月3日前通过“数转系统”提交评测验收申请，企业需根据提示填报提交相关资料",
         "year_inferred": true
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4206,16 +4032,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4276,9 +4100,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -4307,16 +4129,14 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4367,9 +4187,7 @@
         "evidence": "请各申报单位于2026年5月22日前，将纸质申报材料及电子材料一并报送至所在辖区市场监督管理部门，逾期不予受理",
         "year_inferred": false
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -4391,16 +4209,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4424,16 +4240,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4455,16 +4269,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4486,16 +4298,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4517,16 +4327,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4548,16 +4356,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4581,16 +4387,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4612,16 +4416,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4643,16 +4445,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4703,9 +4503,7 @@
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -4727,16 +4525,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4760,16 +4556,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4801,9 +4595,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -4827,16 +4619,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4868,9 +4658,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -4901,9 +4689,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -4927,16 +4713,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -4967,9 +4751,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -5000,9 +4782,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -5027,16 +4807,14 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -5068,9 +4846,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -5104,9 +4880,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -5137,9 +4911,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -5171,9 +4943,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -5205,9 +4975,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -5239,9 +5007,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -5273,9 +5039,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -5311,16 +5075,14 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -5357,16 +5119,14 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "截止时间待核实",
         "evidence": "未识别到明确的企业申报截止日期，请查原文或附件"
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -5397,9 +5157,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -5450,9 +5208,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -5494,16 +5250,14 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
@@ -5535,9 +5289,7 @@
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": false,
@@ -5559,21 +5311,19 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2026-12-31T19:43:18+08:00",
+      "last_checked_at": "2027-01-01T14:49:32+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
         "status": "不适用",
         "evidence": ""
       },
-      "changes": [
-        "baseline"
-      ],
+      "changes": [],
       "mirrors": [],
       "review_status": "待人工复核",
       "checked_this_run": true,
       "attachment_status": "none_detected"
     }
   ],
-  "report_url": "daily/2026-12-31.html"
+  "report_url": "daily/2027-01-01.html"
 }
