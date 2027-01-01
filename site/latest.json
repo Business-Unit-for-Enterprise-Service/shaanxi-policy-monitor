@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "report_type": "shaanxi-policy-daily",
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T15:14:33+08:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:34:14+08:00",
   "timezone": "Asia/Shanghai",
   "count_basis": "discovery_and_changes_on_report_date",
   "counts": {
@@ -28,7 +28,7 @@
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-11-27T17:00:10+08:00",
-      "message": "Network/TLS failure: ConnectTimeout"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "xian-kjj-notices",
@@ -40,7 +40,7 @@
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-11-27T17:00:10+08:00",
-      "message": "Network/TLS failure: ConnectTimeout"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "xian-kjj-policies",
@@ -52,7 +52,7 @@
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-11-27T17:00:10+08:00",
-      "message": "Network/TLS failure: ConnectTimeout"
+      "message": "第 1 页：Network/TLS failure: ConnectTimeout"
     },
     {
       "id": "shaanxi-gxt",
@@ -64,7 +64,7 @@
       "failed": 0,
       "pending": 1,
       "last_success_at": "2026-10-15T21:49:39+08:00",
-      "message": "Network/TLS failure: ConnectionError"
+      "message": "第 1 页：Network/TLS failure: ConnectionError"
     },
     {
       "id": "shaanxi-kjt",
@@ -76,7 +76,7 @@
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-10-15T21:49:39+08:00",
-      "message": "Network/TLS failure: ConnectionError"
+      "message": "第 1 页：Network/TLS failure: ConnectionError"
     },
     {
       "id": "shaanxi-fgw",
@@ -88,7 +88,7 @@
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-10-15T21:49:39+08:00",
-      "message": "Network/TLS failure: ConnectionError"
+      "message": "第 1 页：Network/TLS failure: ConnectionError"
     },
     {
       "id": "shaanxi-czt",
@@ -100,7 +100,7 @@
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-10-15T21:49:39+08:00",
-      "message": "Network/TLS failure: ConnectionError"
+      "message": "第 1 页：Network/TLS failure: ConnectionError"
     },
     {
       "id": "shaanxi-government",
@@ -112,7 +112,7 @@
       "failed": 0,
       "pending": 0,
       "last_success_at": "2026-10-15T21:49:39+08:00",
-      "message": "Network/TLS failure: ConnectionError"
+      "message": "第 1 页：Network/TLS failure: ConnectionError"
     },
     {
       "id": "xian-fgw",
@@ -2895,5 +2895,5 @@
       "changes": []
     }
   ],
-  "report_url": "https://business-unit-for-enterprise-service.github.io/shaanxi-policy-monitor/daily/2026-12-31.html"
+  "report_url": "https://business-unit-for-enterprise-service.github.io/shaanxi-policy-monitor/daily/2027-01-01.html"
 }
