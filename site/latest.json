@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "report_type": "xian-policy-daily",
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T14:49:32+08:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:05:14+08:00",
   "timezone": "Asia/Shanghai",
   "count_basis": "discovery_and_changes_on_report_date",
   "counts": {
@@ -150,7 +150,7 @@
       "checked": 11,
       "failed": 0,
       "pending": 0,
-      "last_success_at": "2027-01-01T14:49:32+08:00",
+      "last_success_at": "2027-01-02T14:05:14+08:00",
       "pages": 2,
       "message": "已检查 2 页；文章按预算轮换复查"
     },
@@ -163,7 +163,7 @@
       "checked": 1,
       "failed": 0,
       "pending": 0,
-      "last_success_at": "2027-01-01T14:49:32+08:00",
+      "last_success_at": "2027-01-02T14:05:14+08:00",
       "pages": 2,
       "message": "已检查 2 页；文章按预算轮换复查"
     },
@@ -176,7 +176,7 @@
       "checked": 14,
       "failed": 0,
       "pending": 0,
-      "last_success_at": "2027-01-01T14:49:32+08:00",
+      "last_success_at": "2027-01-02T14:05:14+08:00",
       "pages": 2,
       "message": "已检查 2 页；文章按预算轮换复查"
     },
@@ -2835,7 +2835,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": "2026-11-27",
@@ -3200,7 +3200,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -3357,7 +3357,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -3433,7 +3433,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": "2026-09-25",
@@ -3587,7 +3587,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": "2026-08-24",
@@ -4002,7 +4002,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": "2026-07-03",
@@ -4032,7 +4032,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4129,7 +4129,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4209,7 +4209,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4240,7 +4240,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4269,7 +4269,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4298,7 +4298,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4327,7 +4327,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4356,7 +4356,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4387,7 +4387,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4416,7 +4416,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4445,7 +4445,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4525,7 +4525,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4556,7 +4556,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4619,7 +4619,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4713,7 +4713,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -4807,7 +4807,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -5075,7 +5075,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -5119,7 +5119,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -5250,7 +5250,7 @@
       ],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -5311,7 +5311,7 @@
       "attachments": [],
       "snippet_suppressed": false,
       "first_seen_at": "2026-12-31T18:43:47+08:00",
-      "last_checked_at": "2027-01-01T14:49:32+08:00",
+      "last_checked_at": "2027-01-02T14:05:14+08:00",
       "last_changed_at": "2026-12-31T18:43:47+08:00",
       "deadline": {
         "date": null,
@@ -5325,5 +5325,5 @@
       "attachment_status": "none_detected"
     }
   ],
-  "report_url": "daily/2027-01-01.html"
+  "report_url": "daily/2027-01-02.html"
 }
